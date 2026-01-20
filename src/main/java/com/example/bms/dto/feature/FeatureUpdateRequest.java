@@ -1,0 +1,14 @@
+package com.example.bms.dto.feature;
+
+import com.example.bms.entity.enums.PricingType;
+import jakarta.validation.constraints.*;
+
+import java.math.BigDecimal;
+
+public record FeatureUpdateRequest(
+    @NotBlank @Size(max = 180) String name,
+    @NotNull PricingType pricingType,
+    @DecimalMin(value = "0.00", inclusive = true) BigDecimal fixedPrice,
+    @DecimalMin(value = "0.00", inclusive = true) BigDecimal hourlyRate,
+    @DecimalMin(value = "0.00", inclusive = true) BigDecimal hours
+) {}

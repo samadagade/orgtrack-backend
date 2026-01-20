@@ -1,0 +1,15 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:bms;DB_CLOSE_DELAY=-1;MODE=PostgreSQL
+    driverClassName: org.h2.Driver
+    username: ep-young-moon-ah2q766o-pooler.c-3.us-east-1.aws.neon.tech
+    password: npg_JynSM3U7luOe
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    open-in-view: false
+
+app:
+  jwt:
+    secret: "TEST_SECRET_32_CHARS_LONG__________"
+    expirationMinutes: 120
